@@ -12,7 +12,7 @@
 
 ![alt text](./resources/images/screenshot_home.png)
 
-🔗 **[デモを試す](https://izu-fish-zukan.web.app/)** | 📱 **スマホ・タブレット対応**
+🔗 **[デモを試す](https://fish-quest-amber.vercel.app)** | 📱 **スマホ・タブレット対応**
 
 </div>
 
